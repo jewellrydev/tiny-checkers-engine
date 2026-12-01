@@ -43,7 +43,7 @@ def E(b,w):
    else:a-=100 if v==-1 else 300;t-=(100 if v==-1 else 300)+(PM[31-s] if v==-1 else PK[31-s])
  if c<12:t+=a*(12-c)//16
  return t*w
-B=38000;n=0;T={};K=[0]*64;H={}
+B=40000;n=0;T={};K=[0]*64;H={}
 class X(Exception):pass
 def O(ms,b,w,tm,p):
  def k(m):
